@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color: Deep Orange -->
+    <color name="primary">#FF3D00</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#FFDBCC</color>
+    <color name="on_primary_container">#330E00</color>
+
+    <!-- Secondary Color: Slate Blue-Grey (Elegant contrast) -->
+    <color name="secondary">#5D5E71</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#E2E1F9</color>
+    <color name="on_secondary_container">#1A1B2C</color>
+
+    <!-- Tertiary Color: Warm Amber (Fits Navigator theme) -->
+    <color name="tertiary">#765A0B</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#FFDF9E</color>
+    <color name="on_tertiary_container">#251A00</color>
+
+    <!-- Neutral & Background -->
+    <color name="background">#FFFBFF</color>
+    <color name="on_background">#201A18</color>
+    <color name="surface">#FFFBFF</color>
+    <color name="on_surface">#201A18</color>
+    <color name="surface_variant">#F5DED8</color>
+    <color name="on_surface_variant">#53433F</color>
+    <color name="outline">#85736E</color>
+
+    <!-- Utility Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5DED8</color>
+    <color name="gray_medium">#85736E</color>
+    <color name="error">#BA1A1A</color>
+</resources>

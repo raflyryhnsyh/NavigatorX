@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_tracker"
+        android:icon="@android:drawable/ic_menu_mylocation"
+        android:title="Tracker"/>
+
+    <item
+        android:id="@+id/nav_capture"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="Capture"/>
+
+    <item
+        android:id="@+id/nav_compass"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Compass"/>
+
+</menu>
