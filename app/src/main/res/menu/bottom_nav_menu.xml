@@ -3,17 +3,27 @@
 
     <item
         android:id="@+id/nav_tracker"
-        android:icon="@android:drawable/ic_menu_mylocation"
+        android:icon="@drawable/ic_tracker"
         android:title="Tracker"/>
 
     <item
-        android:id="@+id/nav_capture"
-        android:icon="@android:drawable/ic_menu_camera"
-        android:title="Capture"/>
+        android:id="@+id/nav_weather"
+        android:icon="@drawable/ic_air"
+        android:title="Weather"/>
 
     <item
-        android:id="@+id/nav_compass"
-        android:icon="@android:drawable/ic_menu_compass"
-        android:title="Compass"/>
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard"/>
+
+    <item
+        android:id="@+id/nav_routes"
+        android:icon="@drawable/ic_route"
+        android:title="Routes"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_account"
+        android:title="Profile"/>
 
 </menu>

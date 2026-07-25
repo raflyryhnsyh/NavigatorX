@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "785049502781",
+    "firebase_url": "https://navigatorx-prod-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "navigatorx-prod",
+    "storage_bucket": "navigatorx-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785049502781:android:d2623c14dfb38c522fd654",
+        "android_client_info": {
+          "package_name": "com.example.geostride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8dFXPpUAfIK4IKuqwUve7_anxMHYvd8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785049502781:android:7b1791e7fface3832fd654",
+        "android_client_info": {
+          "package_name": "com.example.navigatorx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8dFXPpUAfIK4IKuqwUve7_anxMHYvd8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
